@@ -216,3 +216,23 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ── Project specific ─────────────────────────────
+# Datasets are too large for GitHub (and belong to H&M / Kaggle)
+data/*
+!data/README.md
+*.csv
+*.parquet
+*.zip
+
+# Local tool folders
+.databricks/
+.deepeval/
+.vscode/
+.github/modernize/
+
+# Models re-created by the notebook (the deployed copy lives in api/)
+notebooks/*.pkl
+
+# Word lock files
+~$*
